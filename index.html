@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Wordly</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Wordly Dictionary</h1>
+    </header>
+
+    
+        <section class="search-section">
+            <form id="search-form" aria-label="Word search form">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="word-input" 
+                        placeholder="Enter a word to search..." 
+                        aria-label="Word to search"
+                        required
+                    >
+                    <button type="submit" aria-label="Search word">
+                        <span>Search</span>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section id="results" class="results-section" aria-live="polite">
+            <div id="error-message" class="error-message" hidden></div>
+            <div id="word-details" class="word-details" hidden>
+                <div class="word-header">
+                    <h2 id="word-title"></h2>
+                    <div class="word-meta">
+                        <span id="phonetic"></span>
+                        <button id="audio-button" class="audio-button" aria-label="Play pronunciation" hidden>
+                            🔊
+                        </button>
+                    </div>
+                </div>
+
+                <div id="definitions-container">
+                </div>
+
+                <div id="synonyms-container" class="synonyms-section" hidden>
+                    <h3>Synonyms</h3>
+                    <div id="synonyms-list"></div>
+                </div>
+            </div>
+        </section>
+
+    <script src="index.js"></script>
+</body>
+</html> 
